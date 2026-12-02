@@ -32,12 +32,19 @@
 
 <h2>Certificates</h2> <!--PDF cannot be displayed as an image here, make sure that the file is a JPG(start of cert)-->
 <a href = "https://github.com/Jabawari/Jabawari/blob/10e9b1dec047b2ca361c781d32af8b08bc90a689/image_2026-10-05_230949609.png">Ethical Hacking Essentials (EHE) | EC-COUNCIL</a>
-
+<br>
 <a href = "https://github.com/Jabawari/Jabawari/blob/7ca4739ceb09a8e8a6ddfced84f86365360dbada/AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20251017-30-torgc0.jpg">AWS Academy Graduate - Cloud Foundations - Training Badge</a>
-
+<br>
 <a href = "https://github.com/Jabawari/Jabawari/blob/7ca4739ceb09a8e8a6ddfced84f86365360dbada/RedHat_Certificate_Advincula.jpg">Red Hat System Administration | (RH124 - RHA) - Ver. 9.3</a>
-
+<br>
 <a href = "https://github.com/Jabawari/Jabawari/blob/7ca4739ceb09a8e8a6ddfced84f86365360dbada/micro_ai_funda_advincula.jpg">Microsoft Certified | Azure AI Fundamentals </a>
+<br>
+<h3>SysDesks Certificates </h3>
+<a href = "https://sysdesks.com/verify/1faee9d6-7206-4956-b9f1-8e97c5223e7e">First Responder</a>
+<br>
+<a href = "https://sysdesks.com/verify/4f3fb7dd-ae27-45d4-a027-d87354502166">Help Desk Professional </a>
+<br>
+<a href = "https://sysdesks.com/verify/056e47a4-fbee-4b73-8883-a47fde1d6d2b">Desktop Support Technician </a>
 
 <h2>Hobbies</h2> <!--START OF HOBBIES-->
 <a href = "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F_u%2Ffreehand_goat%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFTM3FIenQxN2dLSmUwVzIyc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHwOHIfSXHwvkymAcXcql0KmP0d7oQerIo8Z6JkUReVgmazRnRFrmk5qFdNIg_aem_WJ-ro84g6_cmRcflmhYIXg&h=AUBhhYkn47igOUmvS4OWmn8gO_qbRXWLY4KfVSGOhEahD8d_22j28AMPgQCvsNrQl_qtLPwA44Jd0o_N_uXyY1X9l9tDn9TkFws_s1FGl4cd_0N6hhKy18K6xV-XbTck">Traditional drawing</a>
