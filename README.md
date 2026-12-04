@@ -26,6 +26,8 @@
 <a href = "https://github.com/Jabawari/School_java_exer/blob/70ab7ed23caf40730320b43e4a8806f86e98be95/README.md">Java Homework, Laboratory, and Projects during College</a>
 <br>
 <a href = "https://github.com/Jabawari/Number-Conversion_Java/blob/54de4d4b9a5b58147614042a902ebb875cc23845/README.md">Java mini-project: Number to Word   Converter with GUI</a>
+<br>
+<a href = "https://github.com/Jabawari/School_python/blob/47a12fb46c10ff8716590ebc8f2c00ed1979679f/README.md">Python Homework/Activities during College</a>
 
 <h3>SQL</h3>
 <p>Projects in progrss</p>
