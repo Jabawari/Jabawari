@@ -1,5 +1,5 @@
 <h1> :rocket: Hi, I'm Life Advincula</h1>
-<p>A hardworking, responsible, and motivated individual seeking my first employment opportunity where I can apply my knowledge and skills, gain valuable experience, and contribute positively to the company. I am willing to learn, adaptable, and committed to performing my responsibilities with dedication and professionalism.</p>
+<p>Computer Engineering graduate eager to apply my technical background in the IT industry. Aspiring network engineer with hands-on practice in ticket handling, Active Directory management, networking, cybersecurity, and programming. Motivated to contribute and grow as an IT professional.</p>
 
 <h2>My Projects & Exercises </h2> <!--START OF PROJECTS -->
 <h3>Cybersecurity & Networking</h3>
